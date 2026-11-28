@@ -97,3 +97,4 @@ Every assumption or simplification made while building, and how it could affect 
 - Signal date 2026-11-24 was logged at 2026-11-26T03:58:58 UTC. Its cutoff was 2026-11-25 21:00 UTC, so it is LATE (about 7 hours) and excluded from forward-test results.
 - No bot commit exists for run date 2026-11-25. Hypothesis (unverified): that run wrote nothing and the next run caught up. Cause not yet confirmed from the Actions tab.
 - Log totals on 2026-11-28: 324 rows, 27 dates, 252 live, 72 late. Late dates: 10-22, 10-23, 10-26, 11-03, 11-04, 11-24.
+- Update 2026-11-28: Actions run #35 (2026-11-25, 10:17 AM IST) was red, which confirms the 2026-11-24 signal date was missed by its scheduled run and filled by run #36. Failure cause not yet read from the run log.
